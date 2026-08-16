@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-magic-hour"
+description = "Run Sora 2, Veo 3.1, Kling 3.0 and Seedance inside ComfyUI, plus face swap and lip sync, via the Magic Hour API."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = ["requests", "pillow", "numpy"]
+
+[project.urls]
+Repository = "https://github.com/YOUR_GITHUB/comfyui-magic-hour"
+
+[tool.comfy]
+PublisherId = "YOUR_PUBLISHER_ID"
+DisplayName = "Magic Hour"
+Icon = ""
