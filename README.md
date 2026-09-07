@@ -17,12 +17,12 @@ Video nodes write an `.mp4` into your ComfyUI output folder and return its path.
 
 ## Install
 
-**ComfyUI Manager:** search "Magic Hour" → install.
+**Manual installation:** use the repository below. This package is not yet present in ComfyUI Manager's default catalog.
 
 **Manually:**
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/YOUR_GITHUB/comfyui-magic-hour
+git clone https://github.com/RhythmP28/comfyui-magic-hour
 ```
 Restart ComfyUI.
 
