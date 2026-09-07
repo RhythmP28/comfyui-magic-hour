@@ -6,7 +6,7 @@ license = { file = "LICENSE" }
 dependencies = ["requests", "pillow", "numpy"]
 
 [project.urls]
-Repository = "https://github.com/YOUR_GITHUB/comfyui-magic-hour"
+Repository = "https://github.com/RhythmP28/comfyui-magic-hour"
 
 [tool.comfy]
 PublisherId = "YOUR_PUBLISHER_ID"
